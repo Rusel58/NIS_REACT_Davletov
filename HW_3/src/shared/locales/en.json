@@ -1,0 +1,66 @@
+{
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "loginTitle": "Sign in to your account",
+    "errors": {
+      "required": "This field is required",
+      "invalidCredentials": "Invalid username or password",
+      "network": "Network error. Please try again."
+    }
+  },
+  "register": {
+    "title": "Registration",
+    "stub": "Registration is not supported by the demo API. Use the login page to sign in with test credentials."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to the admin panel"
+  },
+  "products": {
+    "title": "Products",
+    "search": "Search products...",
+    "category": "Category",
+    "price": "Price",
+    "rating": "Rating",
+    "empty": "No products found",
+    "emptySearch": "No products match your search",
+    "loadMore": "Load more",
+    "backToList": "Back to list",
+    "details": "Product details"
+  },
+  "profile": {
+    "title": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "username": "Username"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "pageSize": "Products per page"
+  },
+  "errors": {
+    "generic": "Something went wrong",
+    "notFound": "Page not found",
+    "notFoundDescription": "The page you are looking for does not exist."
+  },
+  "common": {
+    "loading": "Loading...",
+    "retry": "Retry"
+  }
+}
